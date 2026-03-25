@@ -18,6 +18,7 @@ Although toolbox is designed for lightweight use, any implementation of new soft
  5) Deploying a dedicated sandbox
  6) Setting process runtimes
  7) Implementing Access Control List(s)
+ 8) [System Hardening](https://github.com/GioArcilla/System-Hardening)
 
 
 
