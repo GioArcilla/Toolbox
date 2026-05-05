@@ -24,3 +24,7 @@ Although toolbox is designed for lightweight use, any implementation of new soft
 
 ## Version History:
 - 2026-03-24: Initial repo creation, sections added: Disclaimer, General Use Case, Purpose
+
+---
+
+*Built by [Gio Arcilla](https://www.linkedin.com/in/gioarcilla/) &middot; USA*
