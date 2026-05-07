@@ -1,6 +1,6 @@
 
 # Rustdesk set-up guide:
-Taken directly from my daily dev log repo
+Taken directly from my daily-dev-log repo
 
 ---
 
